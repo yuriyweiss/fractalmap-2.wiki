@@ -13,10 +13,14 @@ I would like to check only one solution at a time.
 
 # Mandelbrot special
 Mandelbrot set has hyperbolic components.
+
 Center of hyperbolic component is attractor point for Q(n). At the same time it is solution for one of Q(n) equations.
+
 If we take some point in hyperbolic component, then iterate it for 1000 iterations z(n+1) = z(n)^2 + c, we can get attractor coordinates.
+
 Then we must check, that found point is a solution of Q(n) equation.
 
 # Usage for text objects
 When investigating some region, we can find several points, needed to prove some guess.
+
 All points, found during set navigation can be saved into the database, then used in further investigations.
