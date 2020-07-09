@@ -20,7 +20,7 @@ If we take some point in hyperbolic component, then iterate it for 1000 iteratio
 
 Then we must check, that found point is a solution of Q(n) equation.
 
-# Usage for text objects
+# Usage of text objects
 When investigating some region, we can find several points, needed to prove some guess.
 
 All points, found during set navigation can be saved into the database, then used in further investigations.
