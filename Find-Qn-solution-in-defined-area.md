@@ -1,9 +1,14 @@
 # Problem description
 To prove my guess I need solutions from 1 to 50 power of Q(n) polynomial.
+
 Q(0) = c
+
 Q(1) = c^2 + c           -> Q(1) = Q(0)^2 + c
+
 Q(2) = (c^2 + c)^2 + c   -> Q(2) = Q(1)^2 + c
+
 ...
+
 Q(n+1) = Q(n)^2 + c
 
 Calculation time for solution of Q(10) is 1800 seconds on my device.
